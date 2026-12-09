@@ -106,7 +106,7 @@ body {
     width:  38px;
     height: 38px;
     border-radius: 50%;
-    background-color: var(--color-precip);   /* CHANGED: was %%COLOR_PRECIP%% */
+    background-color: var(--color-precip);
     border: 3px solid white;
     display: flex;
     align-items: center;
