@@ -1,0 +1,59 @@
+<PAMDataset>
+  <Subdataset name="NJmask">
+    <PAMDataset>
+      <Metadata>
+        <MDI key="NC_GLOBAL#Conventions">CF-1.5</MDI>
+        <MDI key="NJmask#coordinates">spatial_ref</MDI>
+        <MDI key="NJmask#_FillValue">nan</MDI>
+        <MDI key="x#_FillValue">nan</MDI>
+        <MDI key="y#_FillValue">nan</MDI>
+      </Metadata>
+      <PAMRasterBand band="1">
+        <Metadata>
+          <MDI key="STATISTICS_MINIMUM">0</MDI>
+          <MDI key="STATISTICS_MAXIMUM">1</MDI>
+          <MDI key="STATISTICS_MEAN">0.77371413255086</MDI>
+          <MDI key="STATISTICS_STDDEV">0.41842630610651</MDI>
+        </Metadata>
+      </PAMRasterBand>
+    </PAMDataset>
+  </Subdataset>
+  <Subdataset name="mask">
+    <PAMDataset>
+      <Metadata>
+        <MDI key="mask#coordinates">spatial_ref</MDI>
+        <MDI key="mask#_FillValue">nan</MDI>
+        <MDI key="NC_GLOBAL#Conventions">CF-1.5</MDI>
+        <MDI key="x#_FillValue">nan</MDI>
+        <MDI key="y#_FillValue">nan</MDI>
+      </Metadata>
+      <PAMRasterBand band="1">
+        <Metadata>
+          <MDI key="STATISTICS_MINIMUM">0</MDI>
+          <MDI key="STATISTICS_MAXIMUM">1</MDI>
+          <MDI key="STATISTICS_MEAN">0.46784978698192</MDI>
+          <MDI key="STATISTICS_STDDEV">0.4989652931847</MDI>
+        </Metadata>
+      </PAMRasterBand>
+    </PAMDataset>
+  </Subdataset>
+  <Subdataset name="DRBmask">
+    <PAMDataset>
+      <Metadata>
+        <MDI key="DRBmask#coordinates">spatial_ref</MDI>
+        <MDI key="DRBmask#_FillValue">nan</MDI>
+        <MDI key="NC_GLOBAL#Conventions">CF-1.5</MDI>
+        <MDI key="x#_FillValue">nan</MDI>
+        <MDI key="y#_FillValue">nan</MDI>
+      </Metadata>
+      <PAMRasterBand band="1">
+        <Metadata>
+          <MDI key="STATISTICS_MINIMUM">0</MDI>
+          <MDI key="STATISTICS_MAXIMUM">1</MDI>
+          <MDI key="STATISTICS_MEAN">0.60255198487712</MDI>
+          <MDI key="STATISTICS_STDDEV">0.48937009552869</MDI>
+        </Metadata>
+      </PAMRasterBand>
+    </PAMDataset>
+  </Subdataset>
+</PAMDataset>

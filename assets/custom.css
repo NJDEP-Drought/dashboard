@@ -1,0 +1,94 @@
+/* ── Reset ───────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────────── */
+#app-header { background-color: #1a3a5c; padding: 14px 28px; }
+#app-header h1 { color: #ffffff; font-size: 22px; }
+#app-header p  { color: #a8c4e0; font-size: 12px; margin-top: 4px; }
+#draft-badge   { color: #ffcc80; font-weight: bold; }
+
+/* ── Main body ───────────────────────────────────────────────────────────── */
+#main-body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    flex: 1;
+}
+
+/* ── Panels ──────────────────────────────────────────────────────────────── */
+.panel {
+    background: #ffffff;
+    border-radius: 6px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.panel h3 { color: #1a3a5c; font-size: 15px; }
+
+#map-panel   { flex: 1 1 380px; }
+#chart-panel { flex: 2 1 420px; }
+
+/* ── Station info text ───────────────────────────────────────────────────── */
+#station-info-text {
+    font-size: 13px;
+    color: #666666;
+    font-style: italic;
+    min-height: 18px;
+}
+
+/* ── Map info box overlay (mirrors Folium's bottom-right text box) ────────── */
+#map-info-box {
+    position:   absolute;
+    bottom:     20px;
+    right:      10px;
+    z-index:    1000;
+    width:      290px;
+    background: white;
+    border:     2px solid #aaaaaa;
+    border-radius: 5px;
+    padding:    10px 12px;
+    font-size:  12px;
+    line-height: 1.5;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.20);
+    pointer-events: none;   /* clicks pass through to the map */
+}
+#map-info-box h3 { font-size: 13px; font-weight: bold; color: #1a3a5c; margin-bottom: 5px; }
+#map-info-box h4 { font-size: 11px; color: #c0392b; margin-top: 8px; }
+
+/* ── Drought region text labels ──────────────────────────────────────────── */
+/* Applied to the dl.Tooltip with permanent=True used for region names.       */
+/* Hides the Leaflet tooltip border/background so only the text shows.         */
+.region-label-tooltip {
+    background:     transparent !important;
+    border:         none !important;
+    box-shadow:     none !important;
+    font-size:      14px;
+    font-weight:    bold;
+    color:          #1a3a5c;
+    white-space:    nowrap;
+    pointer-events: none !important;
+    text-shadow:
+         1px  1px 0 white,
+        -1px  1px 0 white,
+         1px -1px 0 white,
+        -1px -1px 0 white;
+}
+.region-label-tooltip::before { display: none !important; }   /* hide arrow stem */
+
+/* ── Leaflet layer control: allow normal cursor on labels ─────────────────── */
+.leaflet-control-layers label { cursor: pointer; }
+
+/* ── Footer ──────────────────────────────────────────────────────────────── */
+#app-footer { padding: 10px 28px; border-top: 1px solid #cccccc; text-align: center; }
+#app-footer p { color: #999999; font-size: 11px; }
