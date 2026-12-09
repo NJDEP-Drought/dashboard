@@ -1,1 +1,1 @@
-[Drought Station Dashboard](njdep-drought.github.io/dashboard/)
+[Drought Station Dashboard](https://njdep-drought.github.io/dashboard/)
